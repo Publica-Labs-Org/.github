@@ -1,6 +1,6 @@
 # Publica Labs
 
-An independent lab for public research in the humanities: history, economics and art. We use AI and current tools to read, sort and check the record of the past, and publish what we make as things anyone can use.
+Publica Labs is an independent research group working across the social sciences: history, economics and art. We use AI to build apps, tools and datasets for the public.
 
 **Website:** [publicalabs.org](https://publicalabs.org)
 
@@ -17,4 +17,4 @@ Economics and art are in preparation.
 - **Sources first.** Every account is written from sources we keep and list. If no source says it, we leave it out.
 - **Checked, not guessed.** Models read and draft; a separate check must find a claim's words in a stored source before it is published.
 - **Plain words.** Written for curious readers, not specialists.
-- **Open to everyone.** Free to read without an account. Photographs are openly licensed and keep their credits.
+- **Made for the public.** SiteSee works without an account. Photographs are openly licensed and keep their credits.
