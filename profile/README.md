@@ -8,14 +8,9 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 
 [**publicalabs.org**](https://publicalabs.org)
 
-## What we are working on now
-
-**Post-training.** We are post-training models for work across history, economics and art.
-
 ## Research agenda
 
-Where we are heading. These are the problems we are working towards, not finished systems.
-
+- **Post-training.** Post-training models for work across history, economics and art.
 - **Long-horizon research agents.** Agents that plan an inquiry, retrieve across archives and literatures, form hypotheses and go looking for the evidence against them, with every step open to audit.
 - **Grounding and attribution.** Claim-level provenance from a generated statement to the source span that supports it, with verifiers trained and evaluated separately from the generator.
 - **Temporal and contested knowledge.** Representations where facts have time, source and disagreement, so that conflicting accounts remain explicit instead of being averaged into one answer.
@@ -29,27 +24,27 @@ Where we are heading. These are the problems we are working towards, not finishe
 
 ### History
 
-| Programme | Status | What it does |
-|---|---|---|
-| **History Graph** | Live | A temporal knowledge graph of places, people, institutions and events. Claims trace back to their supporting passage, and conflicting accounts are kept. |
-| **Archival Vision** | In research | Models that read manuscripts, marginalia, ledgers and degraded scans, and say where they are uncertain. |
-| **Testing Historical Explanations** | In research | Quantitative and simulation models that stress-test competing explanations of historical change. |
+| Programme | What it does |
+|---|---|
+| **History Graph** | A temporal knowledge graph of places, people, institutions and events. Claims trace back to their supporting passage, and conflicting accounts are kept. |
+| **Archival Vision** | Models that read manuscripts, marginalia, ledgers and degraded scans, and say where they are uncertain. |
+| **Testing Historical Explanations** | Quantitative and simulation models that stress-test competing explanations of historical change. |
 
 ### Economics
 
-| Programme | Status | What it does |
-|---|---|---|
-| **Granular Economic Measurement** | In research | High-resolution panel datasets built from filings, trade manifests, price catalogues and labour records. |
-| **Causal Evidence Atlas** | In research | A map of what empirical economics has established, where it agrees and where it conflicts. |
-| **Networks & Institutional Friction** | In research | How shocks travel through credit, trade and production, and how practice differs from formal rules. |
+| Programme | What it does |
+|---|---|
+| **Granular Economic Measurement** | High-resolution panel datasets built from filings, trade manifests, price catalogues and labour records. |
+| **Causal Evidence Atlas** | A map of what empirical economics has established, where it agrees and where it conflicts. |
+| **Networks & Institutional Friction** | How shocks travel through credit, trade and production, and how practice differs from formal rules. |
 
 ### Art
 
-| Programme | Status | What it does |
-|---|---|---|
-| **Visual Lineage** | In research | How compositions, motifs and techniques travel across workshops, movements and centuries. |
-| **Latent Aesthetics** | In research | Probing vision models for how they represent light, space, brushwork and composition. |
-| **Spatial Canvas** | In research | Spatial, interactive environments for exploring artworks, architecture and collections. |
+| Programme | What it does |
+|---|---|
+| **Visual Lineage** | How compositions, motifs and techniques travel across workshops, movements and centuries. |
+| **Latent Aesthetics** | Probing vision models for how they represent light, space, brushwork and composition. |
+| **Spatial Canvas** | Spatial, interactive environments for exploring artworks, architecture and collections. |
 
 ## Products
 
