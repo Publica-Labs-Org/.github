@@ -8,7 +8,20 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 
 [**publicalabs.org**](https://publicalabs.org)
 
-## Research
+## Research agenda
+
+Where we are heading. These are the problems we are working towards, not finished systems.
+
+- **Long-horizon research agents.** Agents that plan an inquiry, retrieve across archives and literatures, form hypotheses and go looking for the evidence against them, with every step open to audit.
+- **Grounding and attribution.** Claim-level provenance from a generated statement to the source span that supports it, with verifiers trained and evaluated separately from the generator.
+- **Temporal and contested knowledge.** Representations where facts have time, source and disagreement, so that conflicting accounts remain explicit instead of being averaged into one answer.
+- **Multimodal understanding of the record.** Vision-language models for handwriting, degraded scans, maps, ledgers and artworks, adapted to scripts and domains where labelled data is scarce.
+- **Calibration and abstention.** Uncertainty that tracks real error rates under distribution shift, and models that decline when the evidence does not settle a question.
+- **Causal and counterfactual reasoning.** Joining language models to structural, econometric and agent-based models, so that explanations can be tested as well as narrated.
+- **Interpretability.** Sparse feature dictionaries and causal interventions to find what a model has learned about style, composition and historical period, and whether it relies on it.
+- **Evaluation for open-ended domains.** Expert-built benchmarks with held-out sources and leakage controls, for questions where no clean answer key exists.
+
+## Research programmes
 
 ### History
 
@@ -49,4 +62,4 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 
 ## Work with us
 
-Questions, ideas, collections or collaborations: [write to us](https://publicalabs.org).
+AI researchers, domain scholars and holders of collections: if these problems interest you, [write to us](https://publicalabs.org).
