@@ -8,6 +8,10 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 
 [**publicalabs.org**](https://publicalabs.org)
 
+## What we are working on now
+
+**Post-training.** We are post-training models for work across history, economics and art.
+
 ## Research agenda
 
 Where we are heading. These are the problems we are working towards, not finished systems.
