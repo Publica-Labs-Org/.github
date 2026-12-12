@@ -10,7 +10,7 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 
 ## Research agenda
 
-- **Post-training.** Post-training models for work across history, economics and art.
+- **Post-training for scholarly reasoning.** Training models to weigh conflicting evidence, cite what supports each claim and say when the sources don't settle a question, using expert judgement and source verification as training signals.
 - **Long-horizon research agents.** Agents that plan an inquiry, retrieve across archives and literatures, form hypotheses and go looking for the evidence against them, with every step open to audit.
 - **Grounding and attribution.** Claim-level provenance from a generated statement to the source span that supports it, with verifiers trained and evaluated separately from the generator.
 - **Temporal and contested knowledge.** Representations where facts have time, source and disagreement, so that conflicting accounts remain explicit instead of being averaged into one answer.
