@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/Publica-Labs-Org/.github/main/profile/banner.svg" width="100%" alt="Publica Labs. Explore the human record, at scale.">
 </a>
 
-**Publica Labs builds AI models, datasets and apps for art, history, economics and the rest of the social sciences. They are made for the public, for researchers and for anyone curious.**
+**Publica Labs builds AI models, datasets and applications across history, economics and art — turning raw material into new knowledge, tools and products for the public.**
 
 [**publicalabs.org**](https://publicalabs.org)
 
