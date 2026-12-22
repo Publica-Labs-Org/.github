@@ -1,12 +1,34 @@
 <a href="https://publicalabs.org">
-  <img src="https://raw.githubusercontent.com/Publica-Labs-Org/.github/main/profile/banner.svg" width="100%" alt="Publica Labs. Making the qualitative world measurable and computable.">
+  <img src="https://raw.githubusercontent.com/Publica-Labs-Org/.github/main/profile/banner.svg" width="100%" alt="Publica Labs. See history and art at a scale no one could read or look through alone.">
 </a>
 
-**Publica Labs builds AI models, datasets and applications across history, economics and art, turning raw material into new knowledge, tools and products for the public.**
-
-Human societies leave vast, unruly traces: centuries of texts, shifting markets, millions of visual works. Most of it has had to be studied one piece at a time. We build AI systems that can work across it at scale.
+**Publica Labs builds AI models, datasets and apps for history, economics and art. They are made for the public, for researchers and for anyone curious.**
 
 [**publicalabs.org**](https://publicalabs.org)
+
+## Explore
+
+| | Field | What it is |
+|---|---|---|
+| [**SiteSee**](https://getsitesee.com) | History | A living map of historical places, each with a written history, a spoken guide and its sources. On the [web](https://getsitesee.com) and [iPhone](https://apps.apple.com/app/id6787304526). |
+| [**Visual Trend Index**](https://publicalabs.org/visual-trend-index) | Art | How colour, light and style in painting changed over seven centuries, measured from open museum collections. |
+| [**History Graph**](https://publicalabs.org/#history) | History | A map of who, where and when, built from SiteSee's histories. Where a history gives two accounts, both are kept. |
+
+## Questions we're working on
+
+**History**
+- **Archival Vision.** Can a model read old handwriting, and say when it isn't sure of a word?
+- **Testing Historical Explanations.** Which explanations of why things changed hold up against the record?
+
+**Economics**
+- **Granular Economic Measurement.** What do company filings, shipping lists and pay records show that national statistics miss?
+- **Causal Evidence Atlas.** What do economics papers agree on, and which findings fail when repeated?
+- **Networks & Institutional Friction.** How does one bank failure or closed port spread through an economy?
+
+**Art**
+- **Visual Lineage.** How do poses, motifs and techniques travel between artists and centuries?
+- **Latent Aesthetics.** What do AI models notice in a painting that museum labels leave out?
+- **Spatial Canvas.** What if you could step inside an artwork, a building or a whole collection?
 
 ## Research agenda
 
@@ -19,38 +41,6 @@ Human societies leave vast, unruly traces: centuries of texts, shifting markets,
 - **Causal and counterfactual reasoning.** Joining language models to structural, econometric and agent-based models, so that explanations can be tested as well as narrated.
 - **Interpretability.** Sparse feature dictionaries and causal interventions to find what a model has learned about style, composition and historical period, and whether it relies on it.
 - **Evaluation for open-ended domains.** Expert-built benchmarks with held-out sources and leakage controls, for questions where no clean answer key exists.
-
-## Research programmes
-
-### History
-
-| Programme | What it does |
-|---|---|
-| **History Graph** | A temporal knowledge graph of places, people, institutions and events. Claims trace back to their supporting passage, and conflicting accounts are kept. |
-| **Archival Vision** | Models that read manuscripts, marginalia, ledgers and degraded scans, and say where they are uncertain. |
-| **Testing Historical Explanations** | Quantitative and simulation models that stress-test competing explanations of historical change. |
-
-### Economics
-
-| Programme | What it does |
-|---|---|
-| **Granular Economic Measurement** | High-resolution panel datasets built from filings, trade manifests, price catalogues and labour records. |
-| **Causal Evidence Atlas** | A map of what empirical economics has established, where it agrees and where it conflicts. |
-| **Networks & Institutional Friction** | How shocks travel through credit, trade and production, and how practice differs from formal rules. |
-
-### Art
-
-| Programme | What it does |
-|---|---|
-| **Visual Lineage** | How compositions, motifs and techniques travel across workshops, movements and centuries. |
-| **Latent Aesthetics** | Probing vision models for how they represent light, space, brushwork and composition. |
-| **Spatial Canvas** | Spatial, interactive environments for exploring artworks, architecture and collections. |
-
-## Products
-
-| Product | Field | What it is |
-|---|---|---|
-| [**SiteSee**](https://getsitesee.com) | History | A map of historical places, each with a written history, a spoken guide and its bibliography. On the [web](https://getsitesee.com) and [iPhone](https://apps.apple.com/app/id6787304526). |
 
 ## How we work
 
