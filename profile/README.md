@@ -1,8 +1,8 @@
 <a href="https://publicalabs.org">
-  <img src="https://raw.githubusercontent.com/Publica-Labs-Org/.github/main/profile/banner.svg" width="100%" alt="Publica Labs. See history and art at a scale no one could read or look through alone.">
+  <img src="https://raw.githubusercontent.com/Publica-Labs-Org/.github/main/profile/banner.svg" width="100%" alt="Publica Labs. Explore the human record, at scale.">
 </a>
 
-**Publica Labs builds AI models, datasets and apps for history, economics and art. They are made for the public, for researchers and for anyone curious.**
+**Publica Labs builds AI models, datasets and apps for art, history, economics and the rest of the social sciences. They are made for the public, for researchers and for anyone curious.**
 
 [**publicalabs.org**](https://publicalabs.org)
 
